@@ -2,6 +2,14 @@ import { images } from './images';
 
 export const projects = [
     {
+        id: 30,
+        title: 'm3to — circles',
+        url: 'https://m3to-circles2026.netlify.app/',
+        imageURL : images.m3toCircles2026,
+        code : 'https://github.com/socalledsound/m3to-circles2026',
+        description : "An interactive 3×3 grid of spinning sound circles powered by SuperSonic (SuperCollider scsynth in WebAssembly). Click any circle to spin and loop its voice, or drag its outer edge to resize it and scale its amplitude."
+    },
+    {
         id: 29,
         title: 'endless zipper',
         url: 'https://endless-zipper.netlify.app/',

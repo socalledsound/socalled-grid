@@ -20,12 +20,14 @@ import lrs from './img/lrs.jpg'
 import baduEyes from './img/badu-eyes.jpg'
 import silenceFarm from './img/silence-farm.jpg'
 import endlessZipper from './img/endless-zipper.jpg'
+import m3toCircles2026 from './img/m3to-circles2026.png'
 // './img/'
 // './img/'
 // './img/'
 // './img/'
 
 export const images = {
+    m3toCircles2026,
     endlessZipper,
     silenceFarm,
     lrs,
