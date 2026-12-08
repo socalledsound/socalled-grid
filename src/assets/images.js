@@ -19,12 +19,14 @@ import wan from './img/wanTooSmall.jpg'
 import lrs from './img/lrs.jpg'
 import baduEyes from './img/badu-eyes.jpg'
 import silenceFarm from './img/silence-farm.jpg'
+import endlessZipper from './img/endless-zipper.jpg'
 // './img/'
 // './img/'
 // './img/'
 // './img/'
 
 export const images = {
+    endlessZipper,
     silenceFarm,
     lrs,
     baduEyes,

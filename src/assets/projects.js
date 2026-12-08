@@ -2,6 +2,14 @@ import { images } from './images';
 
 export const projects = [
     {
+        id: 29,
+        title: 'endless zipper',
+        url: 'https://endless-zipper.netlify.app/',
+        imageURL : images.endlessZipper,
+        code : null, 
+        description : "just a zipper made out of zippers.  ¯\\_(ツ)_/¯  made with React/Redux, Canvas, SVG and web audio."
+    },
+    {
         id: 28,
         title: 'silence farm',
         url: 'https://priceless-saha-f86b8e.netlify.app/',
