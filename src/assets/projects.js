@@ -55,7 +55,7 @@ export const projects = [
     {
         id: 0,
         title: 'this is not la selva',
-        url: 'http://www.thisisnotlaselva.net',
+        url: 'https://www.thisisnotlaselva.net',
         imageURL : images.laSelva,
         code : null, 
         description : "A kinda sorta homage to David Tudor and Francisco Lopez.  Or maybe I'm just having fun.  The sounds come from cartoon sound effects libraries."
